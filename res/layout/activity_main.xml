@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#4D8C7B"
+    android:backgroundTint="#799D85"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido"></TextView>
+
+    <TableLayout
+        android:layout_width="378dp"
+        android:layout_height="109dp"
+        android:background="#F0F0F0"
+        android:stretchColumns="*">
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView android:text="Usuario" />
+
+            <EditText android:hint="Ingresa su nombre" />
+        </TableRow>
+
+        <TableRow>
+
+            <Button
+                android:background="#EB2323"
+                android:backgroundTint="#FFF9F9"
+                android:text="ingresar" />
+
+            <Button
+                android:background="#FBFBFB"
+                android:backgroundTint="#D0A7A7"
+                android:text="Cancelar" />
+        </TableRow>
+    </TableLayout>
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Warning: si necesita cerrar sesion tiene que cerrar la app del movil" />
+
+</LinearLayout>
